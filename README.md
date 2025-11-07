@@ -1,1 +1,62 @@
-# RINCYJOSEPH63.github.io
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RINCY JOSEPH – Author</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f9f9f9; margin: 0; padding: 0; }
+        header { background-color: #4a90e2; color: white; padding: 20px 0; text-align: center; }
+        .author-photo { border-radius: 50%; width: 150px; height: 150px; object-fit: cover; }
+        .books { display: flex; flex-wrap: wrap; justify-content: center; margin: 40px 0; gap: 30px; }
+        .book { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 220px; text-align: center; }
+        .book img { width: 100%; border-radius: 5px; }
+        .book-title { font-weight: bold; margin: 15px 0 10px; }
+        .buy-link { display: inline-block; padding: 8px 15px; background-color: #4a90e2; color: white; text-decoration: none; border-radius: 5px; }
+        footer { text-align: center; padding: 20px; background-color: #eee; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RINCY JOSEPH</h1>
+        <img src="https://drive.google.com/uc?export=view&id=1DvhW3ZEqwtbL9G4CaFh7VdnRUVhXa4Wr" alt="Author Photo" class="author-photo">
+        <p>Children's Author | Storyteller | Dreamer</p>
+    </header>
+
+   <section class="books">
+    <div class="book">
+        <img src="images/book1.jpg" alt="Xiaoqi and the Lion Cub">
+        <div class="book-title">Xiaoqi and the Lion Cub</div>
+        <a href="https://www.amazon.com/dp/B0FQW9TSP7" class="buy-link" target="_blank">Buy on Amazon</a>
+    </div>
+
+    <div class="book">
+        <img src="images/book2.jpg" alt="A Magic Door in the Tree">
+        <div class="book-title">A Magic Door in the Tree</div>
+        <a href="https://www.amazon.com/dp/B0FV92VSDH" class="buy-link" target="_blank">Buy on Amazon</a>
+    </div>
+
+    <div class="book">
+        <img src="images/book3.jpg" alt="Heaven’s Hidden Kingdom">
+        <div class="book-title">Heaven’s Hidden Kingdom</div>
+        <a href="https://www.amazon.com/dp/B0FVMJTCBV" class="buy-link" target="_blank">Buy on Amazon</a>
+    </div>
+
+    <div class="book">
+        <img src="images/book4.jpg" alt="Crow and the Kingdom of Lost Socks">
+        <div class="book-title">Crow and the Kingdom of Lost Socks</div>
+        <a href="https://www.amazon.com/dp/B0FX9FL89R" class="buy-link" target="_blank">Buy on Amazon</a>
+    </div>
+
+    <div class="book">
+        <div class="book-title">More coming soon…</div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 RINCY JOSEPH. All rights reserved.</p>
+</footer>
+```
+
+</body>
+</html>
